@@ -6,6 +6,11 @@ About the Project
 
 The Personal Expense Tracker is a beginner-friendly application that helps users manage their income and expenses in one place. It allows users to record transactions, view financial summaries, edit or delete records, and track their monthly spending.
 
+## Application Screenshots
+
+### Dashboard
+![Personal Expense Tracker Dashboard](dashboard.png)
+
 Features
 
 - Add income transactions.
