@@ -9,6 +9,14 @@ The Personal Expense Tracker is a beginner-friendly application that helps users
 ## Application Screenshots
 
 ### Dashboard
+
+## Transaction History
+
+![Transaction History](transaction-history.png)
+
+## Monthly Reports and Charts
+
+![charts and Monthly Reports](chats and monthly-report.png)
 ![Personal Expense Tracker Dashboard](dashboard.png)
 
 Features
