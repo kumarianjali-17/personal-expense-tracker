@@ -1,0 +1,4 @@
+expenses.db
+expenses_backup.db
+_pycache_/
+.venv/
